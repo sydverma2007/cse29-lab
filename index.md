@@ -9,4 +9,4 @@ I need to pass this class **please**
 
 [LinkedIn](https://www.linkedin.com/in/syd-verma/)
 
-![Image]([https://unsplash.com/s/photos/funny](https://plus.unsplash.com/premium_photo-1664299631876-f143dc691c4d?q=80&w=997&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D))
+![Image](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1jPWeyKmtMzAU8nhITmc7m8e61isYbV6sLD78-4AI6P6phhEAHv5kFXw&s=10)
