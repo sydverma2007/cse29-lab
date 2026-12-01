@@ -6,3 +6,6 @@
 3. Has lost mobility in hands for 3 months
 
 I need to pass this class **please**
+
+[LinkedIn](https://www.linkedin.com/in/syd-verma/)
+![Image](https://unsplash.com/s/photos/funny)
